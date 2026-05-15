@@ -1,0 +1,254 @@
+body{
+    background-color: rgb(13, 13, 34);
+}
+
+#cabeçalho{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(1, 1, 12);
+    border-radius: 30px;
+}
+
+#logo{
+    position: relative;
+    display: block;
+    margin: auto;
+    top: -90px;
+}
+
+#logoEpic{
+    position: relative;
+    display: block;
+    margin: left;
+    top: -167px;
+    left: 20px;
+}
+
+#btnDownload{
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    right: 40px;
+    top: 35px;
+    border-radius: 10px;
+    background-color: orange;
+    font-size: 25px;
+    font-weight: bold;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    cursor: pointer;
+}
+
+#imgJogo{
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+    top: -150px;
+}
+
+#imagens{
+    position: relative;
+    top: -150px;
+    width: 100%;
+    overflow: hidden;
+}
+
+#slider-track{
+    display: flex;
+    gap: 10px;
+    width: max-content;
+    animation: rolar 50s linear infinite;
+}
+
+#slider-track img{
+    height: 261px;
+    width: 464px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+@keyframes rolar {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+#imagens:hover #slider-track {
+    animation-play-state: running;
+}
+
+#quadrado{
+    position: relative;
+    width: 500px;
+    height: 1000px;
+    background-color: rgb(1, 1, 12);
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 10px;
+    top: -80px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+
+    #iconepage{
+        position: relative;
+        top: -35px;
+    }
+
+    #sobreJogo{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 50px;
+        top: -15px;
+        font-weight: bold;
+    }
+
+    #sobreJogotxt{
+        position: relative;
+        color: white;
+        width: 440px;
+        text-align: center;
+        font-size: 28px;
+        top: -40px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: lighter;
+    }
+}
+
+
+
+
+
+#quadrado2{
+    position: relative;
+    width: 500px;
+    height: 1000px;
+    background-color: rgb(1, 1, 12);
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 10px;
+    top: -80px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+
+    #ondeJogar{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 50px;
+        top: -15px;
+        font-weight: bold;
+    }
+
+    #iconeControle{
+        position: relative;
+        top: -160px;
+    }
+    #consoles{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 60px;
+        top: -270px;
+        font-weight: bold;
+    }
+    #imgConsoles{
+        display: inline-block;
+        position: relative;
+        top: -300px;
+    }
+    #outros{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 60px;
+        top: -310px;
+        font-weight: bold;
+    }
+    #imgOutros{
+        display: inline-block;
+        position: relative;
+        top: -340px;
+    }
+    #avisotxt{
+        position: relative;
+        color: rgb(5, 3, 51);
+        width: 440px;
+        text-align: center;
+        font-size: 28px;
+        top: 80px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: lighter;
+    }
+}
+
+
+#quadrado3{
+    position: relative;
+    width: 500px;
+    height: 1000px;
+    background-color: rgb(1, 1, 12);
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 10px;
+    top: -80px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+
+    #trailer{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 50px;
+        top: -15px;
+        font-weight: bold;
+    }
+    
+    #video{
+        position: relative;
+        top: -40px;
+        border-radius: 10px;
+    }
+
+    #verMaisEm{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 50px;
+        top: -50px;
+        font-weight: bold;
+    }
+
+    #youtubeLogo{
+        display: inline-block;
+        position: relative;
+        top: -80px;
+    }
+    #outrosTrailers{
+        position: relative;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 50px;
+        top: -20px;
+        font-weight: bold;
+    }
+    #video2{
+        position: relative;
+        top: -50px;
+        border-radius: 10px;
+    }
+}
+
+#inferior{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(1, 1, 12);
+    border-radius: 30px;
+}
+
+#creditos{
+    position: relative;
+    color: rgb(16, 16, 41);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    top: 60px;
+}
